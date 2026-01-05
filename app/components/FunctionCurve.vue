@@ -1,5 +1,5 @@
 <template>
-  <tresLine :points="points" color="orange" />
+  <TresLine :points="points" color="orange" />
 </template>
 
 <script setup lang="ts">

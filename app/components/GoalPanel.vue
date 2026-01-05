@@ -1,7 +1,7 @@
 <template>
   <TresCanvas :clear-color="'#111'" :camera="{position:[0,5,10]}">
     <TresOrbitControls />
-    <tresLine :points="goalPoints" color="gray" />
+    <TresLine :points="goalPoints" color="gray" />
   </TresCanvas>
 </template>
 
