@@ -1,8 +1,16 @@
 <template>
-  <TresCanvas :clear-color="'#111'" :camera="{position:[0,5,10]}">
-    <TresOrbitControls />
-    <TresLine :points="goalPoints" color="gray" />
-  </TresCanvas>
+  <ClientOnly>
+    <TresCanvas :clear-color="'#111'">
+       <TresPerspectiveCamera
+        :position="[0, 15, 25]"
+        :look-at="[0, 0, 0]"
+        makeDefault
+      />
+      <TresAmbientLight :intensity="1" />
+
+      <TresLine :points="goalPoints" color="gray" linewidth="2"/>
+    </TresCanvas>
+  </ClientOnly>
 </template>
 
 <script setup lang="ts">
